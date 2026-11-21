@@ -49,7 +49,7 @@ WAIO está diseñado para ser robusto, seguro y **extremadamente liviano**. No n
 
 🎥 **Guía en video:** [Instalación paso a paso | Windows 10 / 11 - v3.3 Deliberate](https://www.youtube.com/watch?v=4JChHw65q7w) — Texto en pantalla en español, narración en inglés.
 
-1. Descargá la carpeta `waio-installer`.
+1. Descargá `waio-3.3-deliberado.zip` desde Releases y extraelo.
 2. Ejecutá `instalar_waio.bat`.
 3. El instalador copiará WAIO a `%USERPROFILE%\.waio` y registrará el menú contextual de Windows.
 4. (Opcional) Instalá `send2trash`: `pip install send2trash`.

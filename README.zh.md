@@ -49,7 +49,7 @@ WAIO 设计为健壮、安全且**极其轻量**。它不需要超级计算机�
 
 🎥 **视频指南：** [Step-by-Step Installation | Windows 10 / 11 - v3.3 Deliberate](https://www.youtube.com/watch?v=4JChHw65q7w) — 屏幕文字为西班牙语，旁白为英语。
 
-1. 下载 `waio-installer` 文件夹。
+1. 从 Releases 下载 `waio-3.3-deliberado.zip` 并解压。
 2. 运行 `instalar_waio.bat`。
 3. 安装程序将把 WAIO 复制到 `%USERPROFILE%\.waio` 并注册 Windows 上下文菜单。
 4. （可选）安装 `send2trash`：`pip install send2trash`。
