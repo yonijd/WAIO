@@ -22,7 +22,7 @@ Sin APIs. Sin tokens. Sin servidores. Sin nube. Todo ocurre en tu máquina.
 
 > *"WAIO nació de una necesidad simple: darle a una IA web un dedo para tocar mi PC. Un comando. Una acción. Pero creció. Hoy es un pulpo: 26 skills, 21 comandos, 4 perfiles de seguridad, voz, HTML, ZIP, PDF, Word, Excel. Todo sin APIs."*
 
-🎥 **[Ver el video demo en YouTube](https://youtu.be/FkuZu94az3A)** | 📺 **[Suscribite al canal](https://www.youtube.com/@waio_dev)**
+🎥 **[Ver el video demo en YouTube](https://youtu.be/FkuZu94az3A)** | 🛠️ **[Ver el video de instalación paso a paso](https://www.youtube.com/watch?v=4JChHw65q7w)** | 📺 **[Suscribite al canal](https://www.youtube.com/@waio_dev)**
 
 ### ⚠️ NOTAS TÉCNICAS DE LA DEMO
 - La prueba del video se realizó usando el perfil de seguridad **`advanced`** (necesario para ejecutar scripts y abrir el navegador). Este perfil no se recomienda para usuarios novatos.
@@ -46,6 +46,8 @@ WAIO está diseñado para ser robusto, seguro y **extremadamente liviano**. No n
 ---
 
 ## 🚀 Instalación
+
+🎥 **Guía en video:** [Instalación paso a paso | Windows 10 / 11 - v3.3 Deliberate](https://www.youtube.com/watch?v=4JChHw65q7w) — Texto en pantalla en español, narración en inglés.
 
 1. Descargá la carpeta `waio-installer`.
 2. Ejecutá `instalar_waio.bat`.

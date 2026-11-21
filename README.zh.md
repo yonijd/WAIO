@@ -22,7 +22,7 @@ AI 非常聪明，但它们被困在浏览器中：无法读取你的文件、�
 
 > *"WAIO 诞生于一个简单的需求：给网页 AI 一根手指去触摸我的电脑。一个命令。一个动作。但它成长了。今天它是一个章鱼：26 项技能、21 个命令、4 种安全配置文件、语音、HTML、ZIP、PDF、Word、Excel。全部无需 API。"*
 
-🎥 **[在 YouTube 观看演示视频](https://youtu.be/FkuZu94az3A)** | 📺 **[订阅频道](https://www.youtube.com/@waio_dev)**
+🎥 **[在 YouTube 观看演示视频](https://youtu.be/FkuZu94az3A)** | 🛠️ **[观看分步安装视频](https://www.youtube.com/watch?v=4JChHw65q7w)** | 📺 **[订阅频道](https://www.youtube.com/@waio_dev)**
 
 ### ⚠️ 演示技术说明
 - 视频测试使用了 **`advanced`** 安全配置文件（执行脚本和打开浏览器所必需）。此配置文件不建议新手用户使用。
@@ -46,6 +46,8 @@ WAIO 设计为健壮、安全且**极其轻量**。它不需要超级计算机�
 ---
 
 ## 🚀 安装
+
+🎥 **视频指南：** [Step-by-Step Installation | Windows 10 / 11 - v3.3 Deliberate](https://www.youtube.com/watch?v=4JChHw65q7w) — 屏幕文字为西班牙语，旁白为英语。
 
 1. 下载 `waio-installer` 文件夹。
 2. 运行 `instalar_waio.bat`。

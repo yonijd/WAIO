@@ -1,121 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO y Metadatos -->
-    <title>WAIO - Give your Web AI hands | Web AI Orchestrator</title>
-    <meta name="description" content="WAIO is an open-source local engine that gives hands and eyes to web AIs (DeepSeek, ChatGPT, Gemini) to read, organize, and execute actions on your PC. No APIs, no tokens, 100% local and secure.">
-    <meta name="keywords" content="WAIO, Web AI Orchestrator, local AI, automation, DeepSeek, ChatGPT, Gemini, open source, no APIs, sandbox, security">
-    <meta name="author" content="Yonijd">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="WAIO - Give your Web AI hands">
-    <meta property="og:description" content="Open-source local engine that connects web AIs with your PC. No APIs, no tokens, 100% local.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://yonijd.github.io/WAIO/index.html">
-    <meta property="og:image" content="https://yonijd.github.io/WAIO/assets/banner.png">
-
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://yonijd.github.io/WAIO/index.html" />
-    <link rel="alternate" hreflang="es" href="https://yonijd.github.io/WAIO/index.es.html" />
-    <link rel="alternate" hreflang="zh" href="https://yonijd.github.io/WAIO/index.zh.html" />
-    <link rel="alternate" hreflang="x-default" href="https://yonijd.github.io/WAIO/index.html" />
-
-    <style>
-        :root { --azul-principal: #0088FF; --azul-claro: #B0BEF0; --fondo-oscuro: #0A0F1E; --fondo-tarjeta: #12182B; --texto-blanco: #F0F4F8; --texto-gris: #A0AEC0; --borde: #1A2238; }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
-        body { background-color: var(--fondo-oscuro); color: var(--texto-blanco); line-height: 1.6; overflow-x: hidden; }
-        .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
-        .banner { width: 100%; border-radius: 12px; border: 1px solid var(--borde); margin-bottom: 30px; }
-        h1 { font-size: 3rem; font-weight: 800; margin-bottom: 5px; color: var(--texto-blanco); }
-        h1 span { color: var(--azul-principal); }
-        .slogan { font-size: 1.8rem; color: var(--azul-claro); font-weight: bold; margin-bottom: 20px; }
-        .lang { font-size: 14px; color: var(--texto-gris); margin-bottom: 30px; }
-        .lang a { color: var(--texto-gris); text-decoration: none; margin-right: 15px; }
-        .lang a.active { color: var(--texto-blanco); font-weight: 600; }
-        .botones { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 50px; }
-        .btn { padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: transform 0.2s, box-shadow 0.2s; display: inline-block; }
-        .btn-primary { background-color: var(--azul-principal); color: #fff; box-shadow: 0 4px 15px rgba(0, 136, 255, 0.3); }
-        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 136, 255, 0.5); }
-        .btn-secondary { background-color: transparent; color: var(--texto-blanco); border: 1px solid var(--borde); }
-        .btn-secondary:hover { background-color: var(--fondo-tarjeta); }
-        .section { margin-bottom: 50px; padding-top: 30px; border-top: 1px solid var(--borde); }
-        .section h2 { font-size: 1.5rem; margin-bottom: 15px; color: var(--azul-principal); }
-        .section p, .section ul { color: var(--texto-gris); margin-bottom: 15px; }
-        .section ul { padding-left: 20px; } .section li { margin-bottom: 8px; }
-        .highlight-box { background-color: rgba(0, 136, 255, 0.1); border-left: 4px solid var(--azul-principal); padding: 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
-        .highlight-box strong { color: var(--texto-blanco); font-size: 1.1rem; }
-        .tree { font-family: 'Courier New', monospace; background-color: #000; border: 1px solid var(--borde); border-radius: 10px; padding: 20px; font-size: 13px; white-space: pre-wrap; color: var(--texto-gris); overflow-x: auto; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin-top: 20px; }
-        .card { background-color: var(--fondo-tarjeta); padding: 20px; border-radius: 10px; border: 1px solid var(--borde); }
-        .card h3 { color: var(--texto-blanco); font-size: 1.1rem; margin-bottom: 8px; }
-        .card p { font-size: 0.9rem; margin-bottom: 0; }
-        .link-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
-        .link-list a { background-color: var(--fondo-tarjeta); border: 1px solid var(--borde); padding: 8px 16px; border-radius: 20px; font-size: 13px; color: var(--texto-blanco); text-decoration: none; transition: border-color 0.2s; }
-        .link-list a:hover { border-color: var(--azul-principal); }
-        footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--borde); text-align: center; font-size: 13px; color: var(--texto-gris); }
-        @media (max-width: 600px) { h1 { font-size: 2.2rem; } .slogan { font-size: 1.4rem; } }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAIO - Give your Web AI hands | Web AI Orchestrator</title>
+<meta name="description" content="WAIO is an open-source local engine that gives hands and eyes to web AIs (DeepSeek, ChatGPT, Gemini) to read, organize, and execute actions on your PC. No APIs, no tokens, 100% local and secure.">
+<meta name="keywords" content="WAIO, Web AI Orchestrator, local AI, automation, DeepSeek, ChatGPT, Gemini, open source, no APIs, sandbox, security">
+<meta name="author" content="Yonijd">
+<meta property="og:title" content="WAIO - Give your Web AI hands">
+<meta property="og:description" content="Open-source local engine that connects web AIs with your PC. No APIs, no tokens, 100% local.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yonijd.github.io/WAIO/index.html">
+<meta property="og:image" content="https://yonijd.github.io/WAIO/assets/banner.png">
+<link rel="alternate" hreflang="en" href="https://yonijd.github.io/WAIO/index.html">
+<link rel="alternate" hreflang="es" href="https://yonijd.github.io/WAIO/index.es.html">
+<link rel="alternate" hreflang="zh" href="https://yonijd.github.io/WAIO/index.zh.html">
+<link rel="alternate" hreflang="x-default" href="https://yonijd.github.io/WAIO/index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#0A0F1E;--blue:#0088FF;--light:#B0BEF0;--card:#12182B;--border:#1A2238;--text:#EAF0FF;--muted:#9AA8CC;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:clip}
+a{color:var(--blue)}a:hover{color:#4DB0FF}
+h1,h2,h3,p,ul,ol,pre{margin:0}
+ul,ol{list-style:none;padding:0}
+.container{width:min(900px,calc(100% - 32px));margin:0 auto;padding:28px 0 12px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:6px 0 18px}
+.brand{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-weight:700;font-size:15px;color:var(--light)}
+.lang{display:flex;gap:6px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.08em}
+.lang a{color:var(--muted);text-decoration:none;padding:7px 10px;border:1px solid transparent;border-radius:999px}
+.lang a:hover{color:#fff;border-color:var(--border)}
+.lang a.active{color:#fff;background:var(--blue);border-color:var(--blue)}
+.banner{border:1px solid var(--border);border-radius:22px;overflow:hidden;background:radial-gradient(720px 260px at 18% 0%,rgba(0,136,255,.38),transparent 62%),linear-gradient(135deg,#0B1A36 0%,#0A0F1E 58%,#101A3A 100%);padding:34px 28px 30px;position:relative}
+.banner::after{content:"{  }";position:absolute;right:22px;top:14px;font-family:"JetBrains Mono",monospace;font-size:52px;line-height:1;color:rgba(176,190,240,.16);font-weight:700}
+.kicker{color:#7ED0FF;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.banner h1{font-size:clamp(56px,12vw,96px);line-height:.92;letter-spacing:-.06em;margin:10px 0 8px;font-weight:700}
+.banner h1 span{color:var(--blue)}
+.slogan{font-size:clamp(20px,5vw,30px);font-weight:600;line-height:1.25;max-width:640px;color:var(--light)}
+.banner p.intro{color:var(--muted);max-width:640px;margin:14px 0 0;font-size:15px}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:999px;padding:12px 18px;font-weight:700;font-size:14px;line-height:1.2;border:1px solid var(--border);background:var(--card);color:var(--text);min-height:44px}
+.btn:hover{border-color:var(--blue);color:#fff;transform:translateY(-1px)}
+.btn-primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 10px 28px rgba(0,136,255,.28)}
+.btn-primary:hover{background:#1A9BFF}
+.btn-secondary{background:transparent;color:var(--light)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.meta span{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(--border);background:rgba(18,24,43,.72);padding:7px 9px;border-radius:999px;color:var(--muted)}
+.section{padding:38px 0 6px;border-top:1px solid var(--border);margin-top:36px}
+.eyebrow{font-family:"JetBrains Mono",monospace;color:var(--blue);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.section h2{font-size:clamp(28px,7vw,38px);line-height:1.1;letter-spacing:-.03em;margin:10px 0 12px;overflow-wrap:anywhere}
+.section p{color:var(--muted);font-size:16px;max-width:760px;margin-bottom:12px;overflow-wrap:anywhere}
+.section p strong{color:var(--text)}
+.lead{color:var(--light)!important;font-size:18px!important;line-height:1.55}
+.hl{background:linear-gradient(180deg,rgba(0,136,255,.14),rgba(18,24,43,.9));border:1px solid #24406A;border-left:4px solid var(--blue);border-radius:14px;padding:20px 22px;margin:18px 0}
+.hl p{color:var(--text);margin:0}
+.hl p+p{margin-top:10px}
+.hl .big{font-size:19px;font-weight:700;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 4px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;min-width:0}
+.card h3{margin:0 0 8px;font-size:18px;line-height:1.25;overflow-wrap:anywhere}
+.card p{font-size:14px;line-height:1.55;margin:0;color:var(--muted)}
+.card .num{font-family:"JetBrains Mono",monospace;color:var(--blue);font-size:28px;font-weight:700;line-height:1;margin-bottom:10px}
+.tree{background:#080D1A;border:1px solid var(--border);border-radius:14px;padding:20px;overflow:auto;font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-size:13px;line-height:1.7;color:#C8D4F5;white-space:pre;margin:18px 0}
+.tree b{color:#fff}
+.steps{counter-reset:step;margin:18px 0 0;display:grid;gap:10px}
+.steps li{counter-increment:step;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 16px 16px 54px;position:relative;overflow-wrap:anywhere}
+.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:16px;top:16px;font-family:"JetBrains Mono",monospace;color:var(--blue);font-weight:700}
+code{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;background:#080D1A;border:1px solid var(--border);padding:2px 6px;border-radius:6px;color:#DCE6FF;overflow-wrap:anywhere}
+.link-list{margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.link-list a{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--text);font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.link-list a:hover{border-color:var(--blue);color:#fff}
+.link-list a span:last-child{color:var(--blue);flex:none}
+.note{font-size:13px!important;border:1px dashed var(--border);border-radius:10px;padding:12px 14px;background:rgba(18,24,43,.6)}
+footer{margin-top:44px;border-top:1px solid var(--border);padding:24px 0 36px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+footer strong{color:var(--light)}
+a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
+@media (max-width:640px){.grid,.grid.three,.link-list{grid-template-columns:1fr}.banner{padding:28px 20px}.banner::after{font-size:38px}.botones .btn{flex:1 1 160px}.container{width:calc(100% - 24px)}}
+</style>
 </head>
 <body>
-    <main class="container">
-        <img src="assets/banner.png" alt="WAIO Banner - Give your Web AI hands" class="banner">
-        <header>
-            <h1><span>{</span> waio <span>}</span></h1>
-            <p class="slogan">Give your Web AI hands.</p>
-        </header>
-        <div class="lang">
-            Language: <a href="index.html" class="active">EN</a>
-            <a href="index.es.html">ES</a>
-            <a href="index.zh.html">中文</a>
-        </div>
-        <div class="botones">
-            <a href="https://github.com/yonijd/WAIO" class="btn btn-secondary" target="_blank">Repository</a>
-            <a href="https://github.com/yonijd/WAIO/releases" class="btn btn-primary">⬇ Download v3.3</a>
-            <a href="https://www.youtube.com/watch?v=FkuZu94az3A" class="btn btn-secondary" target="_blank">Watch Demo</a>
-        </div>
-        <section class="section">
-            <h2>What is WAIO?</h2>
-            <p>WAIO (Web AI Orchestrator) is an open-source local engine that allows a web AI (DeepSeek, ChatGPT, Gemini, Claude) to read, organize, and execute actions on your PC. The AI generates a JSON, WAIO executes it, and returns the result. <strong>No APIs, no tokens, no cloud.</strong></p>
-            <p>Designed to be super lightweight, it runs on older processors (like a 3rd gen Intel i3 or a 1.6 GHz Dual Core) without the need for a GPU.</p>
-        </section>
-        <section class="section">
-            <h2>Research Papers</h2>
-            <p>WAIO is not just a program. It's a laboratory for interaction between Large Language Models (LLMs) and Operating Systems. During its development, we discovered <strong>Passive Context Architecture (PCA)</strong> and documented <strong>Reverse Prompt Injection</strong>. The full papers are available in Spanish, English and Chinese in the <code>/papers/</code> folder of the repository.</p>
-            <div class="link-list">
-                <a href="https://github.com/yonijd/WAIO/tree/main/papers" target="_blank">📚 Browse Papers</a>
-            </div>
-        </section>
-        <section class="section">
-            <h2>Folder-based Sandbox</h2>
-            <div class="highlight-box">
-                <strong>Right-click = Sandbox.</strong>
-                <p style="margin-top: 10px; margin-bottom: 0;">Unlike other agents that host their sandbox in a fixed system folder, WAIO reverses the model. Right-click on any folder (or USB drive), select <em>"Start WAIO Here"</em>, and that folder becomes the sandbox. The only compromised documents are those in that folder. Nothing more. It's safer and more practical.</p>
-            </div>
-        </section>
-        <section class="section">
-            <h2>Features of v3.3</h2>
-            <div class="grid">
-                <div class="card"><h3>🐙 26 Audited Skills</h3><p>From reading PDFs, creating Excel/Word files, compressing ZIPs to text-to-speech.</p></div>
-                <div class="card"><h3>🔒 4 Security Profiles</h3><p>readonly, standard, advanced, debug. With write limits and recycle bin.</p></div>
-                <div class="card"><h3>⚡ Dual-Thread Engine</h3><p>If a JSON is invalid or malicious, the engine doesn't hang. It processes in a queue.</p></div>
-                <div class="card"><h3>🌍 Bilingual by Design</h3><p>Commands with English and Linux format aliases (<code>ls</code>, <code>cat</code>, <code>rm</code>).</p></div>
-            </div>
-        </section>
-        <section class="section">
-            <h2>Satellite Functions</h2>
-            <p>WAIO is not just an engine. It includes tools that expand its ecosystem:</p>
-            <ul>
-                <li><strong>Graphic Viewer:</strong> Real-time monitoring of actions and results.</li>
-                <li><strong>Output Listener:</strong> Automatically copies results to the clipboard to paste into the AI.</li>
-                <li><strong>Transclip:</strong> Bridge for AIs that don't generate JSON (like WhatsApp), translating simple commands.</li>
-            </ul>
-        </section>
-        <section class="section">
-            <h2>Project Structure</h2>
-            <div class="tree">src/waio-3.3-deliberado/
+<main class="container">
+  <div class="topbar">
+    <div class="brand">WAIO · Local engine</div>
+    <nav class="lang" aria-label="Language">
+      <a href="index.html" class="active" aria-current="page">EN</a>
+      <a href="index.es.html">ES</a>
+      <a href="index.zh.html">中文</a>
+    </nav>
+  </div>
+
+  <header>
+    <div class="banner">
+      <div class="kicker">Open source · Local · No cloud</div>
+      <h1>{ waio }<span>.</span></h1>
+      <p class="slogan">Give your Web AI hands.</p>
+      <p class="intro">WAIO connects web AIs to your computer, with no APIs, no tokens and no cloud. You decide what it can touch, in which folder and with what permissions.</p>
+    </div>
+    <div class="botones">
+      <a class="btn" href="https://github.com/yonijd/WAIO" target="_blank" rel="noopener">Repository</a>
+      <a class="btn btn-primary" href="https://github.com/yonijd/WAIO/releases" target="_blank" rel="noopener">⬇ Download v3.3</a>
+      <a class="btn" href="https://www.youtube.com/watch?v=FkuZu94az3A" target="_blank" rel="noopener">▶ Watch Demo</a>
+      <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=4JChHw65q7w" target="_blank" rel="noopener">Watch Installation</a>
+    </div>
+    <div class="meta">
+      <span>WINDOWS 10 / 11</span><span>PYTHON 3.8+</span><span>4 GB RAM</span><span>NO GPU</span><span>VERSION 3.3</span>
+    </div>
+  </header>
+
+  <section class="section" id="what-is">
+    <div class="eyebrow">01 — The concept</div>
+    <h2>What is WAIO?</h2>
+    <p class="lead">WAIO is a <strong>local open-source engine</strong> that gives web AIs hands to work on your computer, with clear rules and under your control.</p>
+    <p>It works with <strong>DeepSeek, ChatGPT, Gemini and Claude</strong>. The AI reasons on its usual website, and WAIO runs the actions you authorize on your machine, using <strong>JSON</strong> as the common language between the AI and your system.</p>
+    <div class="hl">
+      <p class="big">No APIs. No tokens. No cloud.</p>
+      <p>There are no subscriptions, API keys or external services. It is lightweight and runs even on <strong>old processors</strong>: any PC can use it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="papers">
+    <div class="eyebrow">02 — Research</div>
+    <h2>Research Papers</h2>
+    <p>Behind WAIO there is serious research on how an AI can act on a real system without losing control, context or security.</p>
+    <div class="grid">
+      <article class="card"><h3>Passive Context Architecture (PCA)</h3><p>A proposal for context to accompany the action without overloading the AI or exposing more than necessary.</p></article>
+      <article class="card"><h3>Reverse Prompt Injection</h3><p>When the risk doesn’t come from the internet, but from the files, instructions and folders of the machine itself.</p></article>
+    </div>
+    <p style="margin-top:16px">The papers are in <code>/papers/</code>, available in <strong>Spanish, English and Chinese</strong>. WAIO logs every action requested by the AI, making it possible to separate the action log from the narrative log and audit the whole process end to end.</p>
+    <div class="botones"><a class="btn btn-primary" href="https://github.com/yonijd/WAIO/tree/main/papers" target="_blank" rel="noopener">Browse Papers ↗</a></div>
+  </section>
+
+  <section class="section" id="devto">
+    <div class="eyebrow">NEW · Research and Articles — Dev.to</div>
+    <h2>The same research, told as a story</h2>
+    <p>The papers are above. Here, the research is told in <strong>plain language</strong>: what was built, what went wrong, what was learned and why it matters.</p>
+    <p>The research with papers is Passive Context Architecture (PCA) and Reverse Prompt Injection.</p>
+    <p>Research in progress: SAS-CP and RPH-NAP</p>
+    <p>Articles on Dev.to: <a href="https://dev.to/yonijd" target="_blank" rel="noopener">View all articles ↗</a></p>
+  </section>
+
+  <section class="section" id="sandbox">
+    <div class="eyebrow">03 — Practical security</div>
+    <h2>Folder-based Sandbox</h2>
+    <div class="hl">
+      <p class="big">Right-click = Sandbox.</p>
+      <p>Unlike other agents that host their sandbox in a fixed system folder, WAIO reverses the model. Right-click on any folder (or USB drive), select <em>“Start WAIO Here”</em>, and that folder becomes the sandbox. The only compromised documents are those in that folder. Nothing more. It’s safer and more practical.</p>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="eyebrow">04 — Version 3.3</div>
+    <h2>Features of v3.3</h2>
+    <div class="grid">
+      <article class="card"><div class="num">26</div><h3>Audited Skills</h3><p>Capabilities reviewed to run real tasks with clear limits and predictable behavior.</p></article>
+      <article class="card"><div class="num">04</div><h3>Security Profiles</h3><p>4 security profiles: readonly, standard, advanced, debug. With write limits and recycle bin.</p></article>
+      <article class="card"><div class="num">⚡</div><h3>Dual-Thread Engine</h3><p>If a JSON is invalid or malicious, the engine doesn’t hang. It processes in a queue.</p></article>
+      <article class="card"><div class="num">🌍</div><h3>Bilingual by Design</h3><p>Commands with English and Linux format aliases (<code>ls</code>, <code>cat</code>, <code>rm</code>).</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="satellite">
+    <div class="eyebrow">05 — Around the engine</div>
+    <h2>Satellite Functions</h2>
+    <p>Tools that accompany the engine and make visible what happens inside and outside the session.</p>
+    <div class="grid three">
+      <article class="card"><h3>Graphic Viewer</h3><p>See the state, the flow and the results without fighting the terminal.</p></article>
+      <article class="card"><h3>Output Listener</h3><p>Automatically copies results to the clipboard to paste into the AI.</p></article>
+      <article class="card"><h3>Transclip</h3><p>Bridge for AIs that don’t generate JSON (like WhatsApp), translating simple commands.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="structure">
+    <div class="eyebrow">06 — Code</div>
+    <h2>Project Structure</h2>
+    <p>The project is organized to be easy to read, install and audit, even if it’s your first time opening it.</p>
+    <pre class="tree"><b>src/waio-3.3-deliberado/</b>
 ├── core/          # Base commands and satellites
 ├── skills/        # 26 audited skills
 ├── comandos/      # 21 informative JSONs
@@ -124,34 +187,67 @@
 ├── rescue_tools/  # Rescue tools
 ├── waio_escucha.py  # Engine (dual-thread)
 ├── waio_visor.py    # Graphic viewer
-└── instalador_waio.py + instalar_waio.bat</div>
-        </section>
-        <section class="section">
-            <h2>Installation</h2>
-            <p>1. <a href="https://github.com/yonijd/WAIO/releases" style="color: var(--azul-principal); text-decoration: underline;">Download</a> the <code>waio-instalador</code> folder from Releases.<br>
-            2. Run <code>instalar_waio.bat</code>.<br>
-            3. It is automatically created in <code>%USERPROFILE%\.waio</code>.</p>
-            <p style="font-size: 0.9rem;">Requirements: Windows 10/11, Python 3.8+, 4GB RAM.</p>
-        </section>
-        <section class="section">
-            <h2>Repositories & Socials</h2>
-            <div class="link-list">
-                <a href="https://github.com/yonijd/WAIO" target="_blank">GitHub</a>
-                <a href="https://gitlink.org.cn/yonijd/waio" target="_blank">GitLink</a>
-                <a href="https://gitee.com/yonijd/waio" target="_blank">Gitee</a>
-                <a href="https://www.youtube.com/@waio_dev" target="_blank">YouTube</a>
-                <a href="https://www.bilibili.com/es/video/BV1vnx663EU9/" target="_blank">Bilibili</a>
-                <a href="https://dev.to/yonijd" target="_blank">Dev.to</a>
-                <a href="https://www.linkedin.com/in/jonatan-draganczuk-b2675630b/" target="_blank">LinkedIn</a>
-                <a href="https://web.facebook.com/profile.php?id=61596326696361" target="_blank">Facebook</a>
-                <a href="https://whatsapp.com/channel/0029Vb90nbJKwqSYYykJJT0w" target="_blank">WhatsApp</a>
-                <a href="https://buymeacoffee.com/yonijdj" target="_blank">Buy Me a Coffee</a>
-            </div>
-        </section>
-        <footer>
-            <p>Made in Argentina, with mate and patience. 🧉</p>
-            <p>MIT License - 2026</p>
-        </footer>
-    </main>
+└── instalador_waio.py + instalar_waio.bat</pre>
+  </section>
+
+  <section class="section" id="installation">
+    <div class="eyebrow">07 — Get started</div>
+    <h2>Installation</h2>
+    <p>Simple installation, designed for any PC. No complicated setup.</p>
+    <div class="botones"><a class="btn btn-primary" href="https://www.youtube.com/watch?v=4JChHw65q7w" target="_blank" rel="noopener">▶ Video guide</a></div>
+    <p class="note"><strong>Note:</strong> On-screen text in Spanish, narration in English.</p>
+    <ol class="steps">
+      <li><strong>Download <a href="https://github.com/yonijd/WAIO/releases" target="_blank" rel="noopener">waio-instalador</a></strong><br>Download it from the Releases section of the repository.</li>
+      <li><strong>Run instalar_waio.bat</strong><br>Double-click it and follow the on-screen steps.</li>
+      <li><strong>It is created in %USERPROFILE%\.waio</strong><br>The installation lives in your user folder, at <code>%USERPROFILE%\.waio</code>.</li>
+    </ol>
+    <div class="hl"><p><strong>Requirements:</strong> Windows 10/11 · Python 3.8+ · 4GB RAM · Any PC, no GPU · Python in PATH.</p></div>
+  </section>
+
+  <section class="section" id="repositories">
+    <div class="eyebrow">08 — Repositories</div>
+    <h2>Repositories</h2>
+    <p>Find the project code.</p>
+    <ul class="link-list">
+      <li><a href="https://github.com/yonijd/WAIO" target="_blank" rel="noopener"><span>GitHub Repo</span><span>→</span></a></li>
+      <li><a href="https://github.com/yonijd" target="_blank" rel="noopener"><span>GitHub Profile</span><span>→</span></a></li>
+      <li><a href="https://gitlink.org.cn/yonijd/waio" target="_blank" rel="noopener"><span>GitLink</span><span>→</span></a></li>
+    </ul>
+  </section>
+
+  <section class="section" id="community">
+    <div class="eyebrow">09 — Follow the project</div>
+    <h2>Socials and Community</h2>
+    <p>Find the project’s videos, articles and community.</p>
+    <ul class="link-list">
+      <li><a href="https://www.youtube.com/@waio_dev" target="_blank" rel="noopener"><span>YouTube</span><span>→</span></a></li>
+      <li><a href="https://chat.whatsapp.com/J7q1PoLhuWrJZr2mFMSeyL" target="_blank" rel="noopener"><span>WhatsApp Community</span><span>→</span></a></li>
+      <li><a href="https://whatsapp.com/channel/0029Vb90nbJKwqSYYykJJT0w" target="_blank" rel="noopener"><span>WhatsApp Channel</span><span>→</span></a></li>
+      <li><a href="https://dev.to/yonijd" target="_blank" rel="noopener"><span>Dev.to</span><span>→</span></a></li>
+      <li><a href="https://www.linkedin.com/in/jonatan-draganczuk-b2675630b/" target="_blank" rel="noopener"><span>LinkedIn</span><span>→</span></a></li>
+      <li><a href="https://x.com/waio_dev" target="_blank" rel="noopener"><span>X</span><span>→</span></a></li>
+      <li><a href="https://mastodon.social/@yonijd" target="_blank" rel="noopener"><span>Mastodon</span><span>→</span></a></li>
+      <li><a href="https://www.bilibili.com/es/video/BV1vnx663EU9/" target="_blank" rel="noopener"><span>Bilibili demo</span><span>→</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=4JChHw65q7w" target="_blank" rel="noopener"><span>Installation video</span><span>→</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=FkuZu94az3A" target="_blank" rel="noopener"><span>Demo video</span><span>→</span></a></li>
+    </ul>
+  </section>
+
+  <section class="section" id="support">
+    <div class="eyebrow">10 — Support the project</div>
+    <h2>If you’d like to support the project...</h2>
+    <p>Your support helps sustain the ongoing development of the project.</p>
+    <ul class="link-list">
+      <li><a href="https://buymeacoffee.com/yonijdj" target="_blank" rel="noopener"><span>Buy Me a Coffee</span><span>→</span></a></li>
+      <li><a href="https://paypal.me/yonijdj" target="_blank" rel="noopener"><span>PayPal</span><span>→</span></a></li>
+      <li><a href="https://link.mercadopago.com.ar/yonijd" target="_blank" rel="noopener"><span>MercadoPago</span><span>→</span></a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span><strong>Made in Argentina, with mate and patience.</strong> 🧉</span>
+    <span>MIT License · 2026</span>
+  </footer>
+</main>
 </body>
 </html>
