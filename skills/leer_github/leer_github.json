@@ -1,0 +1,71 @@
+{
+  "nombre": "leer_github",
+  "version": "1.0",
+  "autor": "Jonatan Draganczuk",
+  "copyright": "Copyright (c) 2026 Jonatan Draganczuk",
+  "licencia": "MIT",
+  "categoria": "utilities",
+  "tags": [
+    "github",
+    "repo",
+    "leer",
+    "raw",
+    "web"
+  ],
+  "descripcion": "Descarga un archivo de un repo publico de GitHub en vivo (raw + fallback jsDelivr) y lo imprime o lo guarda en local. Resuelve que la IA web no pueda leer raw.githubusercontent.com por cache.",
+  "tipo": "script",
+  "dependencias": {},
+  "script": "leer_github.py",
+  "ruta_script": "skills/leer_github/leer_github.py",
+  "alias": [
+    "leer_repo",
+    "traer_github",
+    "github_read"
+  ],
+  "parametros": {
+    "repo": {
+      "tipo": "string",
+      "requerido": true,
+      "descripcion": "Repo en formato usuario/repo, ej: yonijd/WAIO"
+    },
+    "ruta": {
+      "tipo": "string",
+      "requerido": true,
+      "descripcion": "Ruta del archivo dentro del repo"
+    },
+    "rama": {
+      "tipo": "string",
+      "requerido": false,
+      "descripcion": "Rama, default main"
+    },
+    "salida": {
+      "tipo": "string",
+      "requerido": false,
+      "descripcion": "Ruta local donde guardar. Si esta vacia, solo imprime el contenido"
+    }
+  },
+  "usage": [
+    "repo",
+    "ruta",
+    "rama",
+    "salida"
+  ],
+  "ejemplo": {
+    "comando": "leer_github",
+    "repo": "yonijd/WAIO",
+    "ruta": "PROMPT_SKILL_CREATION.md"
+  },
+  "ejemplos_adicionales": [
+    {
+      "comando": "leer_github",
+      "repo": "yonijd/WAIO",
+      "ruta": "README.md",
+      "salida": "WAIO_README.md"
+    }
+  ],
+  "perfil_minimo": "advanced",
+  "timeout_segundos": 120,
+  "nota": "Works with 'leer_github' directly or with 'ejecutar'. Uses workdir for relative paths. Hace fetch en vivo con urllib, no depende del cache del buscador de la IA web.",
+  "ubicacion": "skills",
+  "ejecutable": true
+}

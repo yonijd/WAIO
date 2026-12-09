@@ -1,0 +1,42 @@
+{
+  "nombre": "listlog",
+  "version": "1.2.0",
+  "autor": "Yonijd",
+  "categoria": "sistema",
+  "tags": ["listar", "directorio", "archivos", "carpetas"],
+  "descripcion": "Lista el contenido directo (solo el primer nivel) de un directorio en un reporte de texto con filas 'TIPO | NOMBRE | BYTES | ELEMENTOS | MODIFICADO'. Los nombres salen completos y los tamanos en bytes exactos. Cada CARPETA indica cuantos elementos contiene. Lo que no se pudo leer se marca con ? y se avisa al final. No entra en las subcarpetas.",
+  "tipo": "script",
+  "dependencias": {},
+  "script": "listlog.py",
+  "ruta_script": "skills/listlog/listlog.py",
+  "alias": ["list_table"],
+  "parametros": {
+    "ruta": {
+      "tipo": "string",
+      "requerido": false,
+      "descripcion": "Ruta del directorio a listar (default: .)",
+      "defecto": "."
+    },
+    "guardar_log": {
+      "tipo": "boolean",
+      "requerido": false,
+      "descripcion": "Guardar log en .ialogpack/logs/"
+    }
+  },
+  "ejemplo": {
+    "comando": "ejecutar",
+    "script": "listlog",
+    "parametros": ["--ruta=./src"]
+  },
+  "ejemplos_adicionales": [
+    {
+      "descripcion": "Listlog directo",
+      "json": {
+        "comando": "listlog",
+        "parametros": ["--ruta=test_skills"]
+      }
+    }
+  ],
+  "perfil_minimo": "solo_lectura",
+  "nota": "Funciona con 'listlog' directo o con 'ejecutar'. Usa workdir para rutas relativas. Solo lista el primer nivel: para ver el contenido de una subcarpeta, ejecutar listlog de nuevo con la ruta de esa subcarpeta. El encabezado del reporte explica los campos."
+}
