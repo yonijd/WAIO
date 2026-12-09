@@ -3,8 +3,8 @@
 In this folder the main project prompts are stored, and other useful prompts that I keep building or recovering.
 
 ## Current content
-- `prompt.txt`: it is the WAIO system prompt, the same one already included inside the code of version `3.3`.
-- `PROMPT_CREACION_SKILLS.es.md` and `PROMPT_SKILL_CREATION.md`: prompts to create new WAIO skills.
+- `PROMPT_MAESTRO_WAIO.es.md`: it is the WAIO 3.3 master prompt.
+- `prompt_voz_sys.md`: it is the WAIO voice prompt.
 
 ## Upcoming prompts
 I will keep adding more prompts as I find them again on my PC or in my chats with AI, and also when I create a new one for specific functions I have solved with WAIO, for example:
