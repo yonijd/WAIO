@@ -122,8 +122,19 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
     </div>
   </section>
 
+
+  <section class="section" id="como-se-hizo">
+    <div class="eyebrow">02 — Cómo se hizo</div>
+    <h2>Cómo se hizo WAIO</h2>
+    <p class="lead">WAIO se fue haciendo sobre la marcha, aprendiendo mientras se construía.</p>
+    <div class="hl">
+      <p class="big">Sin programas agentes. Sin APIs. 0 tokens gastados. $0 en desarrollo.</p>
+      <p>Solo IA web, manualmente o usando WAIO mismo. Lo que empezó como un dedo para tocar la PC se convirtió en un pulpo: 26 skills, 21 comandos, 4 perfiles de seguridad, voz, HTML, ZIP, PDF, Word, Excel. La evolución completa está en <code>versions/</code>, de 2.0 a 3.3.</p>
+    </div>
+  </section>
+
   <section class="section" id="papers">
-    <div class="eyebrow">02 — Investigación</div>
+    <div class="eyebrow">03 — Investigación</div>
     <h2>Papers de Investigación</h2>
     <p>Detrás de WAIO hay investigación seria sobre cómo una IA puede actuar en un sistema real sin perder el control, el contexto ni la seguridad.</p>
     <div class="grid">
@@ -144,7 +155,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="sandbox">
-    <div class="eyebrow">03 — Seguridad práctica</div>
+    <div class="eyebrow">04 — Seguridad práctica</div>
     <h2>Sandbox basado en carpetas</h2>
     <div class="hl">
       <p class="big">Clic derecho = Sandbox.</p>
@@ -153,18 +164,18 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="caracteristicas">
-    <div class="eyebrow">04 — Versión 3.3</div>
+    <div class="eyebrow">05 — Versión 3.3</div>
     <h2>Características de v3.3</h2>
     <div class="grid">
       <article class="card"><div class="num">26</div><h3>Skills Auditados</h3><p>Capacidades revisadas para ejecutar tareas reales con límites claros y comportamiento previsible.</p></article>
       <article class="card"><div class="num">04</div><h3>Perfiles de Seguridad</h3><p>4 perfiles de seguridad: readonly, standard, advanced, debug. Con límites de escritura y papelera de reciclaje.</p></article>
       <article class="card"><div class="num">⚡</div><h3>Motor Dual-Thread</h3><p>Si un JSON es inválido o malicioso, el motor no se cuelga. Procesa en cola.</p></article>
-      <article class="card"><div class="num">🌍</div><h3>Bilingüe por Diseño</h3><p>Comandos con alias en inglés y formato Linux (<code>ls</code>, <code>cat</code>, <code>rm</code>).</p></article>
+      <article class="card"><div class="num">🌍</div><h3>Comandos en español e inglés</h3><p>Los comandos base tienen alias en inglés y formato Linux (<code>ls</code>, <code>cat</code>, <code>rm</code>, <code>mv</code>, <code>mkdir</code>, <code>grep</code>).</p></article>
     </div>
   </section>
 
   <section class="section" id="satelite">
-    <div class="eyebrow">05 — Alrededor del motor</div>
+    <div class="eyebrow">06 — Alrededor del motor</div>
     <h2>Funciones Satélite</h2>
     <p>Herramientas que acompañan al motor y hacen visible lo que pasa dentro y fuera de la sesión.</p>
     <div class="grid three">
@@ -175,7 +186,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="estructura">
-    <div class="eyebrow">06 — Código</div>
+    <div class="eyebrow">07 — Código</div>
     <h2>Estructura del Proyecto</h2>
     <p>El proyecto se organiza para que sea fácil de leer, instalar y auditar, incluso si es la primera vez que lo abrís.</p>
     <pre class="tree"><b>src/waio-3.3-deliberado/</b>
@@ -190,8 +201,24 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
 └── instalador_waio.py + instalar_waio.bat</pre>
   </section>
 
+
+  <section class="section" id="explora">
+    <div class="eyebrow">08 — Explorá el repo</div>
+    <h2>Explorá el repositorio</h2>
+    <p>WAIO no es solo el programa. Estas son las otras partes del proyecto, cada una en su carpeta.</p>
+    <div class="grid three">
+      <article class="card"><h3>📄 papers/</h3><p>Investigación: contexto pasivo, fallas de seguridad e inyección inversa.</p></article>
+      <article class="card"><h3>💬 prompts/</h3><p>Prompts de trabajo: el prompt maestro y el de voz, más otros en construcción o recuperación.</p></article>
+      <article class="card"><h3>🧩 skills/</h3><p>16 skills: 14 del release 3.3 más listlog y leer_github que se están curando o creando.</p></article>
+      <article class="card"><h3>📂 versions/</h3><p>Historia de WAIO: cómo evolucionó de 2.0 a 3.3, paso a paso.</p></article>
+      <article class="card"><h3>⚡ src/</h3><p>WAIO 3.3 &quot;Deliberate&quot;: el programa listo para instalar y usar.</p></article>
+      <article class="card"><h3>🖼️ assets/</h3><p>Imágenes del proyecto: banner y logo.</p></article>
+    </div>
+    <div class="botones"><a class="btn" href="https://github.com/yonijd/WAIO" target="_blank" rel="noopener">Ver repo en GitHub ↗</a></div>
+  </section>
+
   <section class="section" id="instalacion">
-    <div class="eyebrow">07 — Empezar</div>
+    <div class="eyebrow">09 — Empezar</div>
     <h2>Instalación</h2>
     <p>Instalación simple, pensada para cualquier PC. Sin configuraciones complicadas.</p>
     <div class="botones"><a class="btn btn-primary" href="https://www.youtube.com/watch?v=4JChHw65q7w" target="_blank" rel="noopener">▶ Guía en video</a></div>
@@ -205,7 +232,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="repositorios">
-    <div class="eyebrow">08 — Repositorios</div>
+    <div class="eyebrow">10 — Repositorios</div>
     <h2>Repositorios</h2>
     <p>Encontrá el código del proyecto.</p>
     <ul class="link-list">
@@ -216,16 +243,13 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="redes">
-    <div class="eyebrow">09 — Seguí el proyecto</div>
+    <div class="eyebrow">11 — Seguí el proyecto</div>
     <h2>Redes y Comunidad</h2>
     <p>Encontrá los videos, los artículos y la comunidad del proyecto.</p>
     <ul class="link-list">
       <li><a href="https://www.youtube.com/@waio_dev" target="_blank" rel="noopener"><span>YouTube</span><span>→</span></a></li>
-      <li><a href="https://chat.whatsapp.com/J7q1PoLhuWrJZr2mFMSeyL" target="_blank" rel="noopener"><span>WhatsApp Comunidad</span><span>→</span></a></li>
-      <li><a href="https://whatsapp.com/channel/0029Vb90nbJKwqSYYykJJT0w" target="_blank" rel="noopener"><span>WhatsApp Canal</span><span>→</span></a></li>
       <li><a href="https://dev.to/yonijd" target="_blank" rel="noopener"><span>Dev.to</span><span>→</span></a></li>
       <li><a href="https://www.linkedin.com/in/jonatan-draganczuk-b2675630b/" target="_blank" rel="noopener"><span>LinkedIn</span><span>→</span></a></li>
-      <li><a href="https://x.com/waio_dev" target="_blank" rel="noopener"><span>X</span><span>→</span></a></li>
       <li><a href="https://mastodon.social/@yonijd" target="_blank" rel="noopener"><span>Mastodon</span><span>→</span></a></li>
       <li><a href="https://www.bilibili.com/es/video/BV1vnx663EU9/" target="_blank" rel="noopener"><span>Bilibili demo</span><span>→</span></a></li>
       <li><a href="https://www.youtube.com/watch?v=4JChHw65q7w" target="_blank" rel="noopener"><span>Video de instalación</span><span>→</span></a></li>
@@ -234,7 +258,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #7ED0FF;outline-offset:2px}
   </section>
 
   <section class="section" id="apoyo">
-    <div class="eyebrow">10 — Apoyá el proyecto</div>
+    <div class="eyebrow">12 — Apoyá el proyecto</div>
     <h2>Si querés colaborar con el proyecto...</h2>
     <p>Tu apoyo ayuda a sostener el desarrollo continuo del proyecto.</p>
     <ul class="link-list">
