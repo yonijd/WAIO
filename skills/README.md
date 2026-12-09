@@ -1,17 +1,17 @@
-# Skills de WAIO
+# WAIO Skills
 
-Carpeta destinada a incorporar las skills nuevas o auditadas desarrolladas para WAIO, ya sean definitivas o en etapa de prueba.
+Folder for incorporating new or audited skills developed for WAIO, whether final or in testing stage.
 
-## Estado de las carpetas en este directorio
-- **Skills nuevas incorporadas en este envio:** `listlog` y `leer_github` (cada una con su `README.md` y ejemplos de uso).
-- **Skills ya presentes en el release 3.3:** el resto de las carpetas corresponden a skills ya incluidas en la version `3.3` de WAIO. Se conservan aqui para mantener el conjunto visible sin duplicar cambios ni dejar directorios vacios.
+## Status of folders in this directory
+- **New skills incorporated in this shipment:** `listlog` and `leer_github` (each with its `README.md` and usage examples).
+- **Skills already present in release 3.3:** the rest of the folders correspond to skills already included in version `3.3` of WAIO. They are kept here to keep the full set visible without duplicating changes or leaving empty directories.
 
-## Organizacion y convenciones
-- Cada skill reside en su propia subcarpeta con su archivo de definicion (`.json`) y su script (`.py`).
-- En lo posible, cada skill incluye su propio `README.md` detallando parametros, comportamiento, recomendaciones (como evitar rutas absolutas hardcodeadas o directorios restringidos) y ejemplos JSON listos para ejecutar.
-- Antes de integrar una skill nueva al flujo estable, se documenta su estado y pruebas realizadas.
+## Organization and conventions
+- Each skill lives in its own subfolder with its definition file (`.json`) and its script (`.py`).
+- Where possible, each skill includes its own `README.md` detailing parameters, behavior, recommendations (such as avoiding hardcoded absolute paths or restricted directories) and ready-to-run JSON examples.
+- Before integrating a new skill into the stable flow, its status and performed tests are documented.
 
-## Como incorporar una skill
-1. Descarga la carpeta de la skill desde este directorio `skills/`.
-2. Copia la carpeta dentro de la carpeta `skills` ubicada en el directorio de WAIO (ejemplo conceptual: `<usuario>/.waio/skills`, sin rutas fijas hardcodeadas).
-3. Activa WAIO en cualquier carpeta de trabajo: se realizara el indexado automatico y se agregara al `index.json` para poder usarla.
+## How to incorporate a skill
+1. Download the skill folder from this `skills/` directory.
+2. Copy the folder inside the `skills` folder located in the WAIO directory (conceptual example: `<user>/.waio/skills`, without hardcoded fixed paths).
+3. Activate WAIO in any work folder: automatic indexing will run and it will be added to `index.json` so you can use it.

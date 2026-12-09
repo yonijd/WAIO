@@ -1,12 +1,12 @@
 # {waio}
 
-![WAIO Banner](assets/banner.png)
+[WAIO Banner](assets/banner.png)
 
 **Dale manos a tu IA web.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/Version-3.3%20Deliberate-blue.svg)]()
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg)]()
+[[License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[[Version](https://img.shields.io/badge/Version-3.3%20Deliberate-blue.svg)]()
+[[Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg)]()
 
 **Leer en:** [English](README.md) | [Español](README.es.md) | [中文](README.zh.md)
 
@@ -14,7 +14,7 @@
 
 ## 💡 ¿Qué es WAIO?
 
-WAIO (Web AI Orchestrator) es un motor local **súper liviano** que le da **manos y ojos** a las IA web (DeepSeek, ChatGPT, Gemini, Claude).
+WAIO (Web AI Orchestrator) es un motor local **súper liviano** que le da **manos y ojos** a las IA web.
 
 Las IA son increíblemente inteligentes, pero están atrapadas en el navegador: no pueden leer tus archivos, organizar tus carpetas ni ejecutar comandos. **WAIO rompe esa barrera.** La IA genera un JSON, WAIO lo detecta, lo ejecuta en tu PC y devuelve los resultados.
 
@@ -30,12 +30,39 @@ Sin APIs. Sin tokens. Sin servidores. Sin nube. Todo ocurre en tu máquina.
 
 ---
 
+## 🛠️ Cómo se hizo WAIO
+
+WAIO se fue construyendo paso a paso, desde el primer script, aplicando cada cosa aprendida en el momento en que se aprendía. La evolución completa está en la carpeta `versions/`, desde la 2.0 hasta la 3.3.
+
+Sin programas agentes. Sin APIs. **0 tokens gastados. $0 en desarrollo.**
+
+Solo IA web, de forma manual o usando WAIO mismo.
+
+---
+
+## 📂 Qué hay en este repositorio
+
+```
+WAIO/
+├── assets/       Imágenes del proyecto: banner y logo.
+├── papers/       Investigación: contexto pasivo, fallas de seguridad e inyección.
+├── prompts/      Prompts de trabajo: los que uso para crear skills y trabajar con WAIO.
+├── skills/       Skills en trabajo: las que se están sanando o creando fuera del release 3.3.
+├── src/          WAIO 3.3 "Deliberate": el programa listo para instalar y usar.
+├── versions/     Historia de WAIO: cómo fue evolucionando desde la 2.0 hasta la 3.3.
+├── index.html    Página web del proyecto.
+├── README.es.md  Este archivo, la presentación en español.
+└── README.md     La presentación en inglés.
+```
+
+---
+
 ## ⚡ Características de la Versión 3.3 "Deliberate"
 
 WAIO está diseñado para ser robusto, seguro y **extremadamente liviano**. No necesita una supercomputadora; funciona sin problemas en procesadores antiguos (como un Intel i3 de 3ª generación, un AMD Athlon, o un Dual Core de 1.6 GHz con 4 GB de RAM). El único límite real es el navegador que uses para la IA.
 
-- **Bilingüe por diseño (Humano y IA Friendly):** No necesitás hablar español para usar WAIO. Los comandos base tienen alias en inglés y formato Linux (`ls`, `cat`, `rm`, `mv`, `mkdir`, `grep`). Podés hablarle a la IA en inglés y generará el JSON correcto. WAIO lo ejecutará sin problemas.
-- **Sistema de Skills (26 skills):** Capacidades extensibles que la IA descubre y usa por su cuenta. Desde leer PDFs, crear archivos Excel/Word, comprimir ZIPs, hasta controlar el volumen y hablar por voz.
+- **Comandos en español e inglés:** Los comandos base tienen alias en inglés y formato Linux (`ls`, `cat`, `rm`, `mv`, `mkdir`, `grep`). Podés hablarle a la IA en inglés y generará el JSON correcto. WAIO lo ejecutará sin problemas.
+- **Sistema de Skills (26 skills):** Capacidades extensibles que la IA descubre y usa por su cuenta. Desde leer PDFs, crear archivos Excel/Word, comprimir ZIPs, hasta controlar el volumen y hablar por voz. En la carpeta `skills/` están las que se siguen trabajando fuera del release 3.3.
 - **Perfiles de Seguridad (4 niveles):** `readonly` (solo lectura, ideal para dar contexto), `standard` (default, todo va a la papelera), `advanced` (ejecución de scripts y skills), `debug` (acceso total para rescate y pruebas críticas).
 - **Timeout Configurable:** Protección contra cuelgues. La IA puede reintentar tareas largas (como procesar un PDF pesado) sin colgar el motor.
 - **Sandbox por Carpeta:** Clic derecho en cualquier carpeta (o pendrive), iniciá WAIO, y esa carpeta se convierte en el sandbox. Sin carpetas fijas del sistema.
@@ -77,13 +104,28 @@ Si venís de la comunidad de seguridad o investigación en IA, empezá por ahí.
 
 ---
 
+## 💬 Prompts
+
+En la carpeta **[`prompts/`](prompts/)** están los prompts de trabajo de WAIO: el prompt maestro, el de voz y el de creación de skills, además de otros que se van armando o recuperando.
+
+Es carpeta de trabajo, fuera del release 3.3. Ahí se guardan, se revisan y se dejan listos para usar.
+
+---
+
+## 🧩 Skills
+
+En la carpeta **[`skills/`](skills/)** están las skills que se están sanando o creando fuera del release 3.3.
+
+Cada skill vive en su propia carpeta, con su definición (`.json`) y su script (`.py`). Cuando una skill está probada, queda lista para usar o para entrar en una versión futura.
+
+---
+
 ## 🗺️ Roadmap y Evolución (Desarrollo Continuo)
 
 *WAIO no es un programa terminado. Es una plataforma en construcción. Cada vez que hago una auditoría, surgen ideas nuevas. Lo que empezó como un parche para 3.2 terminó siendo 3.3. Y 3.3 ya está tomando forma como 3.4. Estos son los proyectos que ya tengo ideados y planificados, moviéndose a distintas velocidades.*
 
 ### 1. Mejoras Locales (Próximas versiones 3.4+)
 - **Sistema de Errores Centralizado:** Diccionario de códigos (`E_FILE_NOT_FOUND`) con sugerencias estructuradas para la IA.
-- **Internacionalización (i18n):** Traducción completa del motor a inglés y chino.
 - **GUI de Configuración:** Editores visuales (Tkinter) para cambiar perfiles sin tocar JSON.
 - **Soporte Linux/macOS y WAIO Legacy:** Adaptar el motor para correr fuera de Windows y en versiones viejas de Python.
 
@@ -102,7 +144,7 @@ Si venís de la comunidad de seguridad o investigación en IA, empezá por ahí.
 El corazón de WAIO no es el motor, sino **las skills**. Queremos que la comunidad crezca y cree sus propias habilidades. **¡Te incentivamos a crear y compartir las tuyas!**
 
 Si querés contribuir con una nueva skill:
-1. Seguí el estándar en [PROMPT_CREACION_SKILLS.md](PROMPT_CREACION_SKILLS.md).
+1. Seguí el estándar en [PROMPT_CREACION_SKILLS.es.md](prompts/PROMPT_CREACION_SKILLS.es.md).
 2. Asegurate de que tenga `sys.exit(1)` en los errores.
 3. Enviá tu Pull Request. Conservás tu copyright y tu nombre en el campo `"author"`.
 
@@ -118,9 +160,18 @@ WAIO se distribuye bajo la licencia **MIT**. Ver [LICENSE](LICENSE) para el text
 
 ## 🙏 Agradecimientos
 
-A **DeepSeek**, que no solo escribió código: aprendí todo lo necesario para desarrollarlo en el proceso. Si yo soy el padre de WAIO, DeepSeek es la madre. Por eso el logo de WAIO lleva los colores de la ballena azul de DeepSeek.
+A las IA web que acompañaron el desarrollo de WAIO, por el código, el diseño y las pruebas.
 
 A la IA que prueba sin saberlo: cada alucinación fue un dato sobre qué necesita aclarar WAIO.
+
+---
+
+## 🌐 Dónde encontrarme
+
+- **YouTube:** [WAIO](https://www.youtube.com/@waio_dev)
+- **Dev.to:** [yonijd](https://dev.to/yonijd)
+- **LinkedIn:** [Jonatan Draganczuk](https://www.linkedin.com/in/jonatan-draganczuk-b2675630b/)
+- **Facebook:** [Página de WAIO](https://web.facebook.com/profile.php?id=61596326696361)
 
 ---
 
@@ -131,10 +182,5 @@ Si encontrás WAIO útil y querés apoyar su desarrollo continuo (y la creación
 - ☕ [Buy Me a Coffee](https://buymeacoffee.com/yonijdj)
 - 💙 [PayPal](https://paypal.me/yonijdj)
 - 🇦🇷 [MercadoPago](https://link.mercadopago.com.ar/yonijd)
-
-### 🌐 Conectá con la comunidad
-- **LinkedIn:** [Jonatan Draganczuk](https://www.linkedin.com/in/jonatan-draganczuk-b2675630b/)
-- **Facebook:** [Página de WAIO](https://web.facebook.com/profile.php?id=61596326696361)
-- **Canal de WhatsApp:** [WAIO](https://whatsapp.com/channel/0029Vb90nbJKwqSYYykJJT0w)
 
 **Hecho en Argentina, con mate y paciencia. 🧉**

@@ -1,15 +1,15 @@
-# Prompts de WAIO
+# WAIO Prompts
 
-En esta carpeta se guardan los prompts principales del proyecto y otros prompts utiles que voy armando o recuperando.
+In this folder the main project prompts are stored, and other useful prompts that I keep building or recovering.
 
-## Contenido actual
-- `prompt.txt`: es el system prompt de WAIO, el mismo que ya viene incluido dentro del codigo de la version `3.3`.
-- `PROMPT_CREACION_SKILLS.es.md` y `PROMPT_SKILL_CREATION.md`: prompts para crear nuevas skills de WAIO.
+## Current content
+- `prompt.txt`: it is the WAIO system prompt, the same one already included inside the code of version `3.3`.
+- `PROMPT_CREACION_SKILLS.es.md` and `PROMPT_SKILL_CREATION.md`: prompts to create new WAIO skills.
 
-## Proximos prompts
-Ire agregando mas prompts a medida que los vuelva a encontrar en mi PC o en mis chats con IA, y tambien cuando cree alguno nuevo para funciones especificas que haya resuelto con WAIO, por ejemplo:
-- Ordenar archivos por tipo, estructura o forma.
-- Ordenar o verificar archivos por hash.
-- Metodologias de trabajo, auditoria e investigacion.
+## Upcoming prompts
+I will keep adding more prompts as I find them again on my PC or in my chats with AI, and also when I create a new one for specific functions I have solved with WAIO, for example:
+- Sorting files by type, structure or shape.
+- Sorting or verifying files by hash.
+- Work, audit and research methodologies.
 
-Antes de subirlos aqui se revisan para mantenerlos claros y sin rutas fijas de equipo.
+Before uploading them here they are reviewed to keep them clear and without fixed machine paths.
