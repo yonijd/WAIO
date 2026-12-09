@@ -1,10 +1,10 @@
 # {waio}
 
-[WAIO Banner](assets/banner.png)
+![WAIO Banner](assets/banner.png)
 
 **Give hands to your web AI.**
 
-[[License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[[License: 【entity-MIT¦canonical_name=MIT】](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [[Version](https://img.shields.io/badge/Version-3.3%20Deliberate-blue.svg)]()
 [[Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg)]()
 
@@ -59,7 +59,7 @@ WAIO/
 
 ## ⚡ Version 3.3 "Deliberate" Features
 
-WAIO is designed to be robust, secure, and **extremely lightweight**. It doesn't need a supercomputer; it runs fine on old processors (like a 3rd gen Intel i3, an AMD Athlon, or a 1.6 GHz Dual Core with 4 GB of RAM). The only real limit is the browser you use for the AI.
+WAIO is designed to be robust, secure, and **extremely lightweight**. It doesn't need a supercomputer; it runs fine on old processors (like a 3rd gen 【entity-Intel¦canonical_name=Intel】 i3, an 【entity-AMD¦canonical_name=AMD】 Athlon, or a 1.6 GHz Dual Core with 4 GB of RAM). The only real limit is the browser you use for the AI.
 
 - **Commands in Spanish and English:** Base commands have English aliases and Linux format (`ls`, `cat`, `rm`, `mv`, `mkdir`, `grep`). You can talk to the AI in English and it will generate the correct JSON. WAIO will run it without issues.
 - **Skills System (26 skills):** Extensible capabilities the AI discovers and uses on its own. From reading PDFs, creating Excel/Word files, compressing ZIPs, to controlling volume and speaking by voice. In the `skills/` folder are the ones still being worked on outside release 3.3.
